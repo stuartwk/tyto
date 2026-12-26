@@ -22,7 +22,7 @@ swift test
 
 ```swift
 // Package.swift
-.package(url: "https://github.com/stuartwk/tyto", branch: "main")
+.package(url: "https://github.com/stuartwk/tyto", from: "0.1.0")
 // target dependency
 .product(name: "Tyto", package: "tyto")
 ```
